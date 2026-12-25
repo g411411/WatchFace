@@ -1,0 +1,117 @@
+<WatchFace width="450" height="450">
+  <UserConfigurations>
+    <BooleanConfiguration id="seconds" displayName="seconds_hand" defaultValue="FALSE"/>
+  </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <PartText x="191" y="9" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>12</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="284" y="34" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>1</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="351" y="102" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>2</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="376" y="194" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>3</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="351" y="286" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>4</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="284" y="354" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>5</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="191" y="379" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>6</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="99" y="354" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>7</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="31" y="287" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>8</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="6" y="194" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>9</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="31" y="102" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>10</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="98" y="34" width="68" height="62">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="48" weight="BOLD" color="#FFFFFF">
+          <Template>11</Template>
+        </Font>
+      </Text>
+    </PartText>
+    <BooleanConfiguration id="seconds">
+      <BooleanOption id="FALSE">
+        <Group x="0" y="0" width="450" height="450">
+          <AnalogClock x="0" y="0" width="450" height="450">
+            <HourHand resource="hour" x="215" y="121" width="20" height="130" pivotX="0.5" pivotY="0.8"/>
+            <MinuteHand resource="minute" x="217" y="65" width="16" height="200" pivotX="0.5" pivotY="0.8"/>
+          </AnalogClock>
+        </Group>
+      </BooleanOption>
+      <BooleanOption id="TRUE">
+        <Group x="0" y="0" width="450" height="450">
+          <AnalogClock x="0" y="0" width="450" height="450">
+            <HourHand resource="hour" x="215" y="121" width="20" height="130" pivotX="0.5" pivotY="0.8"/>
+            <MinuteHand resource="minute" x="217" y="65" width="16" height="200" pivotX="0.5" pivotY="0.8"/>
+            <SecondHand resource="second" x="221" y="65" width="8" height="200" pivotX="0.5" pivotY="0.8" tintColor="#FF603B">
+              <Sweep frequency="5"/>
+              <Variant mode="AMBIENT" target="alpha" value="0"/>
+            </SecondHand>
+          </AnalogClock>
+        </Group>
+      </BooleanOption>
+    </BooleanConfiguration>
+    <PartDraw x="214" y="214" width="22" height="22">
+      <Ellipse x="0" y="0" width="22" height="22"><Fill color="#FFFFFF"/></Ellipse>
+      <Ellipse x="6" y="6" width="10" height="10"><Fill color="#000000"/></Ellipse>
+    </PartDraw>
+  </Scene>
+</WatchFace>
